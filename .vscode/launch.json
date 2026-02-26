@@ -1,0 +1,14 @@
+{
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Spring Boot-FocusProBackEndVfApplication<FocusProBackEnd-VF>",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "mainClass": "com.example.FocusProBackEnd_VF.FocusProBackEndVfApplication",
+      "projectName": "FocusProBackEnd-VF",
+      "args": "",
+      "envFile": "${workspaceFolder}/.env"
+    }
+  ]
+}
